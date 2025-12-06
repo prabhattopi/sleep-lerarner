@@ -1,50 +1,48 @@
-# Welcome to your Expo app 👋
+# Sleep Learner 👶
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A smart React Native (Expo) application that learns a baby's sleep patterns to generate dynamic schedules and proactive coaching tips.
 
-## Get started
+## 🚀 Features
 
-1. Install dependencies
+* **Smart Scheduling:** Uses an EWMA algorithm to predict optimal wake windows based on age and recent history.
+* **"What-If" Simulation:** Interactive slider to preview how schedule changes impact the day.
+* **Offline First:** Built with `react-native-mmkv` for instant loading and zero data loss.
+* **Coach Engine:** Analyzes data to flag overtiredness, short nap streaks, and consistency wins.
+* **Visual Timeline:** Custom 24-hour visualization of sleep sessions and future recommendations.
+* **Local Notifications:** Automated reminders for wind-down routines and nap times.
 
-   ```bash
-   npm install
-   ```
+## 🛠 Tech Stack
 
-2. Start the app
+* **Framework:** React Native (Expo SDK 54 - New Architecture Enabled)
+* **Styling:** NativeWind v4 (TailwindCSS)
+* **State Management:** Zustand + JSON Storage (MMKV)
+* **Time Logic:** date-fns
+* **Notifications:** expo-notifications
+* **Language:** TypeScript
 
-   ```bash
-   npx expo start
-   ```
+## 🏃‍♂️ How to Run
 
-In the output, you'll find options to open the app in a
+1.  **Install Dependencies:**
+    ```bash
+    npm install
+    ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+2.  **expo installation wrapper for some packages**
+    ```bash
+    npx expo install
+    ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+3.  **Run on Android Emulator:**
+    ```bash
+    npx expo run:android
+    ```
+    *(Note: This creates a development build. Do not use Expo Go.)*
 
-## Get a fresh project
+## 🧪 Running Tests
 
-When you're ready, run:
-
+Run the logic unit tests for the EWMA engine and scheduler:
 ```bash
-npm run reset-project
+npm test
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Thank You
